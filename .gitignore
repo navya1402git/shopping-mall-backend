@@ -1,0 +1,20 @@
+.classpath
+.project
+.settings/
+
+# Maven build
+target/
+
+# Logs
+*.log
+
+# IDE configs
+.classpath
+.project
+.settings/
+.idea/
+*.iml
+
+# OS files
+.DS_Store
+Thumbs.db
